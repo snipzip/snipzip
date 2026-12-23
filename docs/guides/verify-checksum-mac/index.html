@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://snipzip.app/guides/verify-checksum-mac/">
+  <meta property="og:url" content="https://snipzip.app/guides/verify-checksum-mac/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to create and verify checksums on Mac — SnipZip">
+  <meta property="og:description" content="Create a checksum with a new archive, save one for an existing download or verify a SHA-256 checksum in SnipZip on Mac.">
+  <meta property="og:image" content="https://snipzip.app/assets/tour/quicklookarchive-1440.webp">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to create and verify checksums on Mac", "description": "Create a checksum with a new archive, save one for an existing download or verify a SHA-256 checksum in SnipZip on Mac.", "mainEntityOfPage": "https://snipzip.app/guides/verify-checksum-mac/", "publisher": {"@type": "Organization", "name": "iRand OÜ", "url": "https://snipzip.app/"}}</script>
+  <title>How to create and verify checksums on Mac — SnipZip</title>
+  <meta name="description" content="Create a checksum with a new archive, save one for an existing download or verify a SHA-256 checksum in SnipZip on Mac.">
+  <link rel="icon" href="../../assets/icons/app-icon-84.webp">
+  <script src="../../scripts/appearance.js"></script>
+  <link rel="stylesheet" href="../../styles.css?v=23">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../pages.css?v=18">
+  <script defer src="../../scripts/navigation.js?v=17"></script>
+  <link rel="stylesheet" href="../../guides/guide.css?v=4">
+  <link rel="stylesheet" href="../../checksum-demo.css?v=2">
+  <script defer src="../../scripts/checksum-demo.js?v=2"></script>
+  <script defer src="../../scripts/options-guide.js?v=2"></script>
+  <script defer src="../../scripts/viewer.js"></script>
+</head>
+<body id="top">
+  <a class="skip-main" href="#main">Skip to content</a>
+  <nav aria-label="Main">
+    <a class="brand" href="../../#top"><img src="../../assets/icons/app-icon-84.webp" width="32" height="32" alt="">SnipZip</a>
+    <a class="download" href="https://apps.apple.com/us/app/snipzip/id6782188699?mt=12">Download free</a>
+    <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links" hidden><span></span></button>
+    <div id="links">
+      <a class="feature-link" href="../../#features">Features</a>
+      <a href="../../formats.html">Formats</a>
+      <a aria-current="page" href="../../guides/">Guides</a>
+      <a href="../../#pro">Pro</a>
+      <a href="../../faq.html">FAQ</a>
+      <div id="appearance" role="radiogroup" aria-label="Appearance" hidden>
+        <label title="Use system appearance">
+          <input type="radio" name="theme" value="system" aria-label="System" checked>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="3"/><path d="M12 18v3m-4 0h8"/></svg>
+        </label>
+        <label title="Light mode">
+          <input type="radio" name="theme" value="light" aria-label="Light">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </label>
+        <label title="Dark mode">
+          <input type="radio" name="theme" value="dark" aria-label="Dark">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14A9 9 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z"/></svg>
+        </label>
+      </div>
+    </div>
+  </nav>
+  <main id="main" tabindex="-1">
+    <article>
+      <header class="intro">
+        <a href="../../guides/">Guides</a> / Downloads
+        <h1>How to create and verify checksums on Mac</h1>
+        <p>To check a download, open it in <b>Browse</b> and click <b># Checksum</b> or <b>Verify checksum</b>. To share your own archive, you can <a href="#create">create a checksum with it</a> or <a href="#existing">save one for an existing file</a>.</p>
+        <small>By iRand OÜ · 3 min read · Free feature</small>
+      </header>
+      <div class="reading">
+        <h2>1. Find the checksum button in Browse</h2>
+        <p>In <b>Browse</b>, look beside the file and folder count. The button changes when SnipZip finds a matching checksum file next to the archive. Choose the view that matches your screen, then use the arrows to follow each step.</p>
+        <div class="checksum-demo" data-gallery data-detected role="region" aria-label="Checksum walkthrough">
+          <a class="zip-shot" href="../../assets/tour/checksum-manual.webp"><img src="../../assets/tour/checksum-manual.webp" alt="Checksum button below the archive name"></a>
+        </div>
+        <p><b>No file detected?</b> Click <b># Checksum</b> to enter the reference yourself.</p>
+        <p><b>Blue Verify checksum link?</b> SnipZip found a checksum file beside your archive. Click the link to open the window with the reference already loaded.</p>
+        <h2>2. Compare with the publisher’s value</h2>
+        <p>In <b>Archive Checksum</b>, open the <b>Algorithm</b> menu and choose the same algorithm the publisher used. SnipZip supports <b>MD5</b>, <b>SHA-1</b>, <b>SHA-256</b> and <b>SHA-512</b>. This example uses SHA-256.</p>
+        <p>SnipZip calculates a value from your download and displays it at the top. The field below needs a separate reference from a source you trust.</p>
+        <ul>
+          <li><b>Have a text value?</b> Copy the checksum for your exact download from the publisher’s page. For SHA-256, that’s 64 hexadecimal characters. Paste it under <b>Verify checksum</b>.</li>
+          <li><b>Have a file?</b> Drop it into the dashed box or click <b>Choose a file…</b>. If a file is already selected, use <b>Change…</b> to replace it.</li>
+        </ul>
+        <p>Check that the reference is for your exact download, then click <b>Verify checksum</b> at the bottom left of the <a href="../../assets/tour/checksum-window.webp">Archive Checksum window</a>.</p>
+        <h2>3. Read the result</h2>
+        <p><b>Checksum verified</b> means the calculated value matches the reference. Click <b>Done</b> to return to the archive. The green result appears below its name.</p>
+        <a class="status-shot" href="../../assets/tour/checksum-verified.webp"><img loading="lazy" width="1864" height="1624" src="../../assets/tour/checksum-verified.webp" alt="Green Checksum verified result beneath new_project.zip. Open the full screenshot."></a>
+        <p><b>Checksum mismatch?</b> Hold off on opening or running the contents. Check the version, filename and algorithm against the publisher’s page. If they’re correct, download the archive again from the official source and repeat the check.</p>
+        <h2>Does a match mean the file is safe?</h2>
+        <p>A match tells you the archive agrees with the reference. It can’t tell you whether the contents are safe to run. Pasting SnipZip’s own calculated value back into the verification field would only compare the file with itself.</p>
+        <h2 id="create">Create a checksum with a new archive</h2>
+        <p>In <b>Create</b>, add your files, name the archive and select the format. Click <b>Options</b> below the blue Create button.</p>
+        <figure class="option-guide">
+          <div class="option-tabs" hidden role="group" aria-label="Create screenshots"><button>1. Create</button><button>2. Checksum File</button></div>
+          <div class="option-frame"><a href="../../assets/tour/options-start.webp"><img width="1864" height="1624" loading="lazy" src="../../assets/tour/options-start.webp" srcset="../../assets/tour/options-start-800.webp 800w, ../../assets/tour/options-start.webp 1864w" sizes="(max-width:760px) 96vw, 690px" alt="Nine items in Create with Options below Create ZIP."></a><button hidden class="option-trigger">Options</button></div>
+          <div class="option-frame"><a href="../../assets/tour/options-checksum.webp"><img width="1864" height="1624" loading="lazy" src="../../assets/tour/options-checksum.webp" srcset="../../assets/tour/options-checksum-800.webp 800w, ../../assets/tour/options-checksum.webp 1864w" sizes="(max-width:760px) 96vw, 690px" alt="Create checksum file is selected with SHA-256 as the algorithm."></a></div>
+          <figcaption>Create checksum file is selected with SHA-256 as the algorithm. Select the image to enlarge it.</figcaption>
+        </figure>
+        <p>Tick <b>Create checksum file</b>, choose <b>SHA-256</b> and click <b>Save</b>. Create the archive as usual. For <code>Archive.zip</code>, SnipZip writes <code>Archive.zip.sha256</code> in the same folder.</p>
+        <figure class="option-guide">
+          <div class="option-frame"><a href="../../assets/tour/checksum-finder.webp"><img width="2064" height="1152" loading="lazy" src="../../assets/tour/checksum-finder.webp" srcset="../../assets/tour/checksum-finder-800.webp 800w, ../../assets/tour/checksum-finder.webp 2064w" sizes="(max-width:760px) 96vw, 690px" alt="Finder lists new_project.zip and new_project.zip.sha256 together."></a></div>
+          <figcaption>Keep <b>new_project.zip.sha256</b> beside <b>new_project.zip</b> so SnipZip can find it automatically.</figcaption>
+        </figure>
+        <p>If the checkbox is disabled, turn off <a href="../split-archives-mac/">Split Volumes</a>. Automatic checksum creation requires a single output file.</p>
+        <h2 id="existing">Save a checksum for an existing archive</h2>
+        <ol>
+          <li>Open the archive in <b>Browse</b>. Click <b># Checksum</b> below its name. If a reference file was detected, click the blue <b>Verify checksum</b> link instead.</li>
+          <li>Select the algorithm and wait for <b>Calculated checksum</b> to appear.</li>
+          <li>Click <b>Save…</b> below the calculated value to write a checksum file, or <b>Copy</b> to paste the value into a message or download page.</li>
+        </ol>
+        <figure>
+          <a class="zip-shot" href="../../assets/tour/options-browse.webp"><img loading="lazy" width="1424" height="1488" src="../../assets/tour/options-browse.webp" srcset="../../assets/tour/options-browse-800.webp 800w, ../../assets/tour/options-browse.webp 1424w" sizes="(max-width:760px) 96vw, 690px" alt="Archive Checksum with Save and Copy below the calculated SHA-256 value and the verification field empty."></a>
+          <figcaption>You can leave the verification field empty when creating a checksum.</figcaption>
+        </figure>
+        <p>If you edit the archive later, calculate a fresh checksum for the version you share.</p>
+        <div class="related"><a href="../preview-zip-files-mac/">Preview an archive in Finder →</a><a href="../../formats.html">Supported formats →</a></div>
+      </div>
+    </article>
+  </main>
+  <footer>
+    <a href="../../#top">SnipZip</a>
+    <a href="../../formats.html">Formats</a>
+    <a href="../../guides/">Guides</a>
+    <a href="../../release-notes.html">Release notes</a>
+    <a href="../../faq.html">FAQ</a>
+    <a href="../../privacy.html">Privacy</a>
+    <a href="../../terms.html">Terms</a>
+    <a href="../../faq.html#support">Support</a>
+    <p class="publisher">© 2026 iRand OÜ <span aria-hidden="true">·</span> <a href="../../terms.html#trademarks">Apple trademark credits</a></p>
+  </footer>
+</body>
+</html>

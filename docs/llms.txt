@@ -1,17 +1,19 @@
 # SnipZip
 
-> SnipZip is a native macOS archive utility for creating ZIP archives, browsing archive contents, and extracting selected files. SnipZip is published by iRand OÜ.
+> SnipZip is a native archive manager for macOS 14 or later, published by iRand OÜ. Preview 35+ archive formats in Finder with Quick Look, search filenames and extract selected files. ZIP creation is free.
 
 Lang: en
 Canonical: https://snipzip.app/
 
 ## Services
 
-- [Create archives](https://snipzip.app/): Create ZIP archives for free. SnipZip Pro adds creation of additional archive formats and options.
+- [Create archives](https://snipzip.app/): Create ZIP archives for free. SnipZip Pro is a one-time purchase that adds 7z, TAR and ISO creation, among other features.
 - [Browse and extract archives](https://snipzip.app/formats.html): Open, browse, search, and extract more than 35 archive and compression formats, including ZIP, 7Z, RAR, TAR, ISO, and CAB.
 - [Search and selective extraction](https://snipzip.app/): Search archive filenames and paths, then extract selected files or folders. Search does not inspect file contents.
 - [Finder integration](https://snipzip.app/faq.html): Use Finder actions and Quick Look to work with archives and folders.
-- [Archive automation](https://snipzip.app/): Use Apple Shortcuts, SnipZip Pro's Workflow Builder, and SnipZip Pro command-line tools.
+- [Checksums](https://snipzip.app/guides/verify-checksum-mac/): Create and verify checksums for free in SnipZip. Checksum automation requires Pro.
+- [Editing](https://snipzip.app/guides/edit-zip-7z-mac/): Pro edits ZIP and 7z archives, excluding password-protected and split archives.
+- [Archive automation](https://snipzip.app/#automation): Use Apple Shortcuts on macOS 26 or later, SnipZip Pro's Workflow Builder, and SnipZip Pro command-line tools.
 
 ## What We Do Not Do
 
@@ -20,8 +22,18 @@ Canonical: https://snipzip.app/
 - SnipZip processes archive files locally on the Mac; it is not an online archive-conversion service.
 - SnipZip is a macOS app.
 
+## Mac guides
+
+- [Preview archives in Finder](https://snipzip.app/guides/preview-zip-files-mac/): Select an archive and press Space. The free extension works with all 35+ supported archive formats.
+- [Preview folders](https://snipzip.app/guides/preview-folders-mac/): Use the separate folder extension to see folder contents and sizes.
+- [Remove Mac metadata from ZIP files](https://snipzip.app/guides/remove-macosx-from-zip/): SnipZip automatically skips Mac metadata files when creating ZIPs. See options for existing ZIPs.
+- [Protect ZIP and 7z files](https://snipzip.app/guides/password-protect-zip-mac/): Create password-protected archives with Pro. Open supported encrypted archives for free.
+- [Split ZIP and 7z archives](https://snipzip.app/guides/split-archives-mac/): Choose a part size with Pro and keep the parts together for extraction.
+- [Use the SnipZip CLI](https://snipzip.app/guides/snipzip-cli-mac/): Set up the Pro command-line tools and grant folder access.
+
 ## Key Information
 
+- [Step-by-step Mac guides and interactive examples](https://snipzip.app/guides/)
 - [Supported formats and creation options](https://snipzip.app/formats.html)
 - [Frequently asked questions and setup help](https://snipzip.app/faq.html)
 - [Privacy policy](https://snipzip.app/privacy.html)

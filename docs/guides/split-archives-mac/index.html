@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://snipzip.app/guides/split-archives-mac/">
+  <meta property="og:url" content="https://snipzip.app/guides/split-archives-mac/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to split ZIP and 7z archives on Mac — SnipZip">
+  <meta property="og:description" content="Choose a part size, share all the pieces and open the correct file to extract them.">
+  <meta property="og:image" content="https://snipzip.app/assets/tour/quicklookarchive-1440.webp">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to split ZIP and 7z archives on Mac", "description": "Choose a part size, share all the pieces and open the correct file to extract them.", "mainEntityOfPage": "https://snipzip.app/guides/split-archives-mac/", "publisher": {"@type": "Organization", "name": "iRand OÜ", "url": "https://snipzip.app/"}}</script>
+  <title>How to split ZIP and 7z archives on Mac — SnipZip</title>
+  <meta name="description" content="Choose a part size, share all the pieces and open the correct file to extract them.">
+  <link rel="icon" href="../../assets/icons/app-icon-84.webp">
+  <script src="../../scripts/appearance.js"></script>
+  <link rel="stylesheet" href="../../styles.css?v=23">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../pages.css?v=18">
+  <script defer src="../../scripts/navigation.js?v=17"></script>
+  <link rel="stylesheet" href="../../guides/guide.css?v=4">
+  <script defer src="../../scripts/options-guide.js?v=2"></script>
+  <script defer src="../../scripts/viewer.js"></script>
+</head>
+<body id="top">
+  <a class="skip-main" href="#main">Skip to content</a>
+  <nav aria-label="Main">
+    <a class="brand" href="../../#top"><img src="../../assets/icons/app-icon-84.webp" width="32" height="32" alt="">SnipZip</a>
+    <a class="download" href="https://apps.apple.com/us/app/snipzip/id6782188699?mt=12">Download free</a>
+    <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links" hidden><span></span></button>
+    <div id="links">
+      <a class="feature-link" href="../../#features">Features</a>
+      <a href="../../formats.html">Formats</a>
+      <a aria-current="page" href="../../guides/">Guides</a>
+      <a href="../../#pro">Pro</a>
+      <a href="../../faq.html">FAQ</a>
+      <div id="appearance" role="radiogroup" aria-label="Appearance" hidden>
+        <label title="Use system appearance">
+          <input type="radio" name="theme" value="system" aria-label="System" checked>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="3"/><path d="M12 18v3m-4 0h8"/></svg>
+        </label>
+        <label title="Light mode">
+          <input type="radio" name="theme" value="light" aria-label="Light">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </label>
+        <label title="Dark mode">
+          <input type="radio" name="theme" value="dark" aria-label="Dark">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14A9 9 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z"/></svg>
+        </label>
+      </div>
+    </div>
+  </nav>
+  <main id="main" tabindex="-1">
+    <article>
+      <header class="intro">
+        <a href="../../guides/">Guides</a> / Creating archives
+        <h1>How to split ZIP and 7z archives on Mac</h1>
+        <p>In SnipZip Pro, choose <b>ZIP</b> or <b>7z</b> in Create. Click <b>Options</b>, turn on <b>Split Volumes</b> and set the maximum size of each part. Save the settings and create the archive.</p>
+        <small>By iRand OÜ · 2 min read · <a href="../../#pro">SnipZip Pro</a></small>
+      </header>
+      <div class="reading">
+        <figure class="option-guide">
+          <div class="option-tabs" hidden role="group" aria-label="Create screenshots"><button>1. Create</button><button>2. Split Volumes</button></div>
+          <div class="option-frame"><a href="../../assets/tour/options-start.webp"><img width="1864" height="1624" loading="lazy" src="../../assets/tour/options-start.webp" srcset="../../assets/tour/options-start-800.webp 800w, ../../assets/tour/options-start.webp 1864w" sizes="(max-width:760px) 96vw, 690px" alt="Nine items in Create with Options below Create ZIP."></a><button hidden class="option-trigger">Options</button></div>
+          <div class="option-frame"><a href="../../assets/tour/options-split.webp"><img width="1864" height="1624" loading="lazy" src="../../assets/tour/options-split.webp" srcset="../../assets/tour/options-split-800.webp 800w, ../../assets/tour/options-split.webp 1864w" sizes="(max-width:760px) 96vw, 690px" alt="This ZIP example uses a part size of 700 MB."></a></div>
+          <figcaption>This ZIP example uses a part size of 700 MB. Select the image to enlarge it.</figcaption>
+        </figure>
+        <h2>Choose a size that fits the upload limit</h2>
+        <p>If a service accepts files up to 1 GB each, try the <b>700 MB</b> preset. That leaves room below the limit. The number of parts depends on the compressed size, so the final part may be smaller.</p>
+        <ol>
+          <li>Drag your files into <b>Create</b> and enter a name such as <b>Project</b>.</li>
+          <li>Use the arrow on the blue Create button to choose <b>ZIP</b> or <b>7z</b>. Click <b>Options</b> directly below it.</li>
+          <li>Turn on <b>Split Volumes</b>. Choose a preset or enter a whole number and select MB or GB. The minimum size is 1 MB.</li>
+          <li>Click <b>Save</b>, then click the blue Create button. Choose a destination and send every part together.</li>
+        </ol>
+        <h2>Which file should the recipient open?</h2>
+        <p>Save all parts in the same folder and keep their original names. Each set represents one archive. You only need to start extraction once.</p>
+        <ul>
+          <li><b>ZIP</b> — For <code>Project.z01</code>, <code>Project.z02</code> and <code>Project.zip</code>, open <b>Project.zip</b>.</li>
+          <li><b>7z</b> — For <code>Project.7z.001</code>, <code>Project.7z.002</code> and <code>Project.7z.003</code>, open <b>Project.7z.001</b>.</li>
+        </ul>
+        <figure class="option-guide">
+          <div class="option-tabs" hidden role="group" aria-label="Split archives in Finder"><button>ZIP</button><button>7z</button></div>
+          <div class="option-frame"><a href="../../assets/tour/split-zip-finder.webp"><img width="2064" height="1152" loading="lazy" src="../../assets/tour/split-zip-finder.webp" srcset="../../assets/tour/split-zip-finder-800.webp 800w, ../../assets/tour/split-zip-finder.webp 2064w" sizes="(max-width:760px) 96vw, 690px" alt="Four numbered ZIP parts beside split-zip.zip in Finder."></a></div>
+          <div class="option-frame"><a href="../../assets/tour/split-7z-finder.webp"><img width="2064" height="1152" loading="lazy" src="../../assets/tour/split-7z-finder.webp" srcset="../../assets/tour/split-7z-finder-800.webp 800w, ../../assets/tour/split-7z-finder.webp 2064w" sizes="(max-width:760px) 96vw, 690px" alt="Three numbered 7z parts beginning with split-7zip.7z.001 in Finder."></a></div>
+          <figcaption>Open <b>split-zip.zip</b> for the ZIP example or <b>split-7zip.7z.001</b> for the 7z example.</figcaption>
+        </figure>
+        <p>If extraction fails, check for missing numbers and duplicate-download suffixes such as <code>(1)</code>. Ask the sender for any missing part.</p>
+        <h2>Why is Create checksum file disabled?</h2>
+        <p>SnipZip can create a checksum alongside a single archive. Turn off <b>Split Volumes</b> to enable that option.</p>
+        <div class="related"><a href="../verify-checksum-mac/#create">Create a checksum →</a><a href="../password-protect-zip-mac/">Protect a ZIP with a password →</a></div>
+      </div>
+    </article>
+  </main>
+  <footer>
+    <a href="../../#top">SnipZip</a>
+    <a href="../../formats.html">Formats</a>
+    <a href="../../guides/">Guides</a>
+    <a href="../../release-notes.html">Release notes</a>
+    <a href="../../faq.html">FAQ</a>
+    <a href="../../privacy.html">Privacy</a>
+    <a href="../../terms.html">Terms</a>
+    <a href="../../faq.html#support">Support</a>
+    <p class="publisher">© 2026 iRand OÜ <span aria-hidden="true">·</span> <a href="../../terms.html#trademarks">Apple trademark credits</a></p>
+  </footer>
+</body>
+</html>

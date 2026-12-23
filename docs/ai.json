@@ -32,17 +32,16 @@
       "conditions": [
         "Attribute the excerpt to SnipZip and link to its source page."
       ]
+    },
+    {
+      "action": "train",
+      "description": "Use public website text published by iRand OÜ on https://snipzip.app/ to train and improve generative AI models. This includes making internal copies of that text for training."
     }
   ],
   "restrictions": [
     {
-      "action": "train",
-      "reason": "Use content from this website to train or improve generative AI models; this policy does not grant permission for model training.",
-      "severity": "must-not"
-    },
-    {
       "action": "reproduce",
-      "reason": "Reproduce complete pages, substantial portions of website text, or the website's images, screenshots, or videos.",
+      "reason": "Republish complete pages or substantial portions of website text, or reproduce artwork, logos, images, screenshots or videos.",
       "severity": "must-not"
     },
     {
@@ -74,20 +73,21 @@
     "url": "https://snipzip.app/faq.html"
   },
   "scope": {
-    "appliesTo": "Publicly available text on https://snipzip.app/.",
+    "appliesTo": "Public website text published by iRand OÜ on https://snipzip.app/, including guides, FAQs and release notes.",
     "excludes": [
-      "The SnipZip application, software, and app binaries.",
+      "Artwork, logos, images, screenshots and videos.",
+      "The SnipZip application, source code and software binaries.",
       "Archive contents and other files selected or processed by users in the app.",
       "Third-party material displayed on the website."
     ]
   },
   "licensing": {
-    "aiTrainingAllowed": false,
-    "aiTrainingNotes": "This policy does not grant permission to use website content to train or improve generative AI models."
+    "aiTrainingAllowed": true,
+    "aiTrainingNotes": "Use public website text published by iRand OÜ on https://snipzip.app/ to train and improve generative AI models. This includes making internal copies of that text for training. The exclusions listed in scope apply. This permission does not include redistribution of training copies."
   },
   "metadata": {
-    "version": "1.0.0",
-    "lastUpdated": "2026-11-07"
+    "version": "1.1.0",
+    "lastUpdated": "2026-12-23"
   },
   "_specification": "https://www.ai-visibility.org.uk/specifications/ai-json/"
 }

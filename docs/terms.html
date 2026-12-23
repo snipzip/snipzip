@@ -1,58 +1,53 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://snipzip.app/terms.html">
+  <meta property="og:url" content="https://snipzip.app/terms.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Terms of Use — SnipZip">
+  <meta property="og:description" content="Terms of Use for SnipZip.">
+  <meta property="og:image" content="https://snipzip.app/assets/tour/quicklookarchive-1440.webp">
   <title>Terms of Use — SnipZip</title>
   <meta name="description" content="Terms of Use for SnipZip." />
-  <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://snipzip.app/terms.html" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="SnipZip" />
-  <meta property="og:title" content="Terms of Use — SnipZip" />
-  <meta property="og:description" content="Terms of Use for the SnipZip macOS archive utility and website." />
-  <meta property="og:url" content="https://snipzip.app/terms.html" />
-  <meta property="og:image" content="https://snipzip.app/assets/icons/app-icon.png" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Terms of Use — SnipZip" />
-  <meta name="twitter:description" content="Terms of Use for the SnipZip macOS archive utility and website." />
-  <meta name="twitter:image" content="https://snipzip.app/assets/icons/app-icon.png" />
-  <link rel="shortcut icon" type="image/x-icon" href="./favicon.ico?v=4" />
-  <link rel="icon" type="image/x-icon" href="./favicon.ico?v=4" />
-  <link rel="icon" type="image/png" sizes="32x32" href="./favicon.png?v=4" />
-  <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png?v=4" />
-  <link rel="manifest" href="./site.webmanifest?v=4" />
-  <link rel="stylesheet" href="styles.css?v=13" />
+  <link rel="icon" href="assets/icons/app-icon-84.webp">
+  <script src="scripts/appearance.js"></script>
+  <link rel="stylesheet" href="styles.css?v=23">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="pages.css?v=17">
+  <script defer src="scripts/navigation.js?v=17"></script>
+  <script defer src="scripts/support.js"></script>
 </head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="index.html#top" aria-label="SnipZip home">
-      <span class="app-icon"><img src="assets/icons/app-icon-84.webp" width="84" height="84" alt="" /></span>
-      <span>SnipZip</span>
-    </a>
-    <nav class="desktop-nav" aria-label="Primary navigation">
-      <a href="index.html#features">Features</a>
+<body id="top" class="subpage">
+  <a class="skip-main" href="#main">Skip to content</a>
+  <nav aria-label="Main">
+    <a class="brand" href="./#top"><img src="assets/icons/app-icon-84.webp" width="32" height="32" alt="">SnipZip</a>
+    <a class="download" href="https://apps.apple.com/us/app/snipzip/id6782188699?mt=12">Download free</a>
+    <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links" hidden><span></span></button>
+    <div id="links">
+      <a class="feature-link" href="./#features">Features</a>
       <a href="formats.html">Formats</a>
-      <a href="index.html#pro">Pro</a>
+      <a href="guides/">Guides</a>
+      <a href="./#pro">Pro</a>
       <a href="faq.html">FAQ</a>
-      <a href="privacy.html">Privacy</a>
-    </nav>
-    <div class="header-actions">
-      <a class="header-cta" href="https://apps.apple.com/us/app/snipzip/id6782188699?mt=12">Download</a>
-      <details class="mobile-menu">
-        <summary>Menu</summary>
-        <nav aria-label="Mobile navigation">
-          <a href="index.html#features">Features</a>
-          <a href="formats.html">Formats</a>
-          <a href="index.html#pro">Pro</a>
-          <a href="faq.html">FAQ</a>
-          <a href="privacy.html">Privacy</a>
-        </nav>
-      </details>
+      <div id="appearance" role="radiogroup" aria-label="Appearance" hidden>
+        <label title="Use system appearance">
+          <input type="radio" name="theme" value="system" aria-label="System" checked>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="3"/><path d="M12 18v3m-4 0h8"/></svg>
+        </label>
+        <label title="Light mode">
+          <input type="radio" name="theme" value="light" aria-label="Light">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </label>
+        <label title="Dark mode">
+          <input type="radio" name="theme" value="dark" aria-label="Dark">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14A9 9 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z"/></svg>
+        </label>
+      </div>
     </div>
-  </header>
-
-  <main class="legal-page">
+  </nav>
+  <main id="main" tabindex="-1" class="legal-page">
     <section class="legal-hero">
       <p class="eyebrow">Legal</p>
       <h1>Terms of Use</h1>
@@ -163,15 +158,21 @@
         <p><a href="https://snipzip.app">https://snipzip.app</a></p>
       </section>
     </article>
+    <section id="trademarks">
+      <h2>Apple trademark credits</h2>
+      <p>Apple, the Apple logo, Finder, Mac and macOS are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store and Mac App Store are service marks of Apple Inc.</p>
+    </section>
   </main>
-
   <footer>
-    <span>© 2026 iRand OÜ • SnipZip</span>
+    <a href="./#top">SnipZip</a>
     <a href="formats.html">Formats</a>
+    <a href="guides/">Guides</a>
+    <a href="release-notes.html">Release notes</a>
     <a href="faq.html">FAQ</a>
-    <a href="privacy.html">Privacy Policy</a>
+    <a href="privacy.html">Privacy</a>
     <a href="terms.html">Terms</a>
-    <a href="https://github.com/snipzip/snipzip">GitHub</a>
+    <a href="faq.html#support">Support</a>
+    <p class="publisher">© 2026 iRand OÜ <span aria-hidden="true">·</span> <a href="terms.html#trademarks">Apple trademark credits</a></p>
   </footer>
 </body>
 </html>

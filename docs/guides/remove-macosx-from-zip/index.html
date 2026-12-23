@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://snipzip.app/guides/remove-macosx-from-zip/">
+  <meta property="og:url" content="https://snipzip.app/guides/remove-macosx-from-zip/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to remove __MACOSX and .DS_Store from ZIP files on Mac — SnipZip">
+  <meta property="og:description" content="Open a ZIP in SnipZip Pro, remove __MACOSX and .DS_Store, then save a copy. New ZIPs skip these files automatically for free.">
+  <meta property="og:image" content="https://snipzip.app/assets/tour/quicklookarchive-1440.webp">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to remove __MACOSX and .DS_Store from ZIP files on Mac", "description": "Open a ZIP in SnipZip Pro, remove __MACOSX and .DS_Store, then save a copy. New ZIPs skip these files automatically for free.", "mainEntityOfPage": "https://snipzip.app/guides/remove-macosx-from-zip/", "publisher": {"@type": "Organization", "name": "iRand OÜ", "url": "https://snipzip.app/"}}</script>
+  <title>How to remove __MACOSX and .DS_Store from ZIP files on Mac — SnipZip</title>
+  <meta name="description" content="Open a ZIP in SnipZip Pro, remove __MACOSX and .DS_Store, then save a copy. New ZIPs skip these files automatically for free.">
+  <link rel="icon" href="../../assets/icons/app-icon-84.webp">
+  <script src="../../scripts/appearance.js"></script>
+  <link rel="stylesheet" href="../../styles.css?v=23">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../pages.css?v=18">
+  <script defer src="../../scripts/navigation.js?v=17"></script>
+  <link rel="stylesheet" href="../../guides/guide.css">
+  <script defer src="../../scripts/viewer.js"></script>
+</head>
+<body id="top">
+  <a class="skip-main" href="#main">Skip to content</a>
+  <nav aria-label="Main">
+    <a class="brand" href="../../#top"><img src="../../assets/icons/app-icon-84.webp" width="32" height="32" alt="">SnipZip</a>
+    <a class="download" href="https://apps.apple.com/us/app/snipzip/id6782188699?mt=12">Download free</a>
+    <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links" hidden><span></span></button>
+    <div id="links">
+      <a class="feature-link" href="../../#features">Features</a>
+      <a href="../../formats.html">Formats</a>
+      <a aria-current="page" href="../../guides/">Guides</a>
+      <a href="../../#pro">Pro</a>
+      <a href="../../faq.html">FAQ</a>
+      <div id="appearance" role="radiogroup" aria-label="Appearance" hidden>
+        <label title="Use system appearance">
+          <input type="radio" name="theme" value="system" aria-label="System" checked>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="3"/><path d="M12 18v3m-4 0h8"/></svg>
+        </label>
+        <label title="Light mode">
+          <input type="radio" name="theme" value="light" aria-label="Light">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </label>
+        <label title="Dark mode">
+          <input type="radio" name="theme" value="dark" aria-label="Dark">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14A9 9 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z"/></svg>
+        </label>
+      </div>
+    </div>
+  </nav>
+  <main id="main" tabindex="-1">
+    <article>
+      <header class="intro">
+        <a href="../../guides/">Guides</a> / Sharing files
+        <h1>How to remove __MACOSX and .DS_Store from ZIP files on Mac</h1>
+        <p>Open the ZIP in SnipZip Pro, click <b>Edit</b> and mark the extra files for removal. Choose <b>Save As…</b> to keep the original and make a copy for sharing.</p>
+        <small>By iRand OÜ · 1 min read · <a href="#new">Creating a new ZIP is free</a></small>
+      </header>
+      <div class="reading">
+        <h2 id="existing">Remove the extra files in SnipZip Pro</h2>
+        <ol>
+          <li>Open your ZIP in SnipZip and click <b>Edit</b>.</li>
+          <li>Click the minus button at the right of the <code>__MACOSX</code> row. A line through the name means the folder is marked for removal.</li>
+          <li>Check the other folders for <code>.DS_Store</code> and files starting with <code>._</code>. Mark those too. For example, remove <code>._logo.png</code> and keep <code>logo.png</code>.</li>
+          <li>Choose <b>Save As…</b> and name the copy <b>project-share.zip</b>. <b>Save</b> replaces the original.</li>
+        </ol>
+        <figure>
+          <video controls playsinline preload="none" width="1636" height="1396" poster="../../assets/videos/remove-metadata-poster.webp" src="../../assets/videos/remove-metadata.mp4" aria-label="Marking the __MACOSX folder for removal in project.zip"></video>
+          <figcaption>Watch the folder name change after clicking the minus button. <a href="../../assets/tour/remove-metadata.webp">View full-size screenshot ↗</a></figcaption>
+        </figure>
+        <p>Editing is available for ZIPs that aren’t encrypted or split into parts.</p>
+        <h2 id="new">Making a new ZIP? SnipZip skips these files for free</h2>
+        <p>Choose <b>Create</b>, drop in your files or folders and click <b>Create ZIP</b>. SnipZip automatically skips <code>__MACOSX</code>, <code>.DS_Store</code> and <code>._</code> files. You’ll see a confirmation below the archive name.</p>
+        <a class="zip-shot" href="../../assets/tour/create.webp"><img loading="lazy" width="1864" height="1624" src="../../assets/tour/create-1440.webp" alt="SnipZip Create window with eight items ready to save as new_project.zip"></a>
+        <details>
+          <summary><b>Free alternative with Apple Shortcuts</b></summary>
+          <p>On macOS 26 or later, open Shortcuts and add SnipZip’s <b>Remove Mac Metadata</b> action to a new shortcut. Click <b>Archive</b> to choose an unencrypted ZIP.</p>
+          <a class="zip-shot" href="../../assets/tour/metadata-shortcuts.webp"><img loading="lazy" width="1366" height="314" style="border-radius:12px" src="../../assets/tour/metadata-shortcuts.webp" alt="SnipZip’s Remove Mac metadata action in Shortcuts with Archive and Destination ready to choose and Show When Run checked."></a>
+          <p>Expand the action to choose a <b>Destination</b>, or leave it unset to save beside the original. Run the shortcut to create the copy.</p>
+        </details>
+        <div class="related"><a href="../preview-zip-files-mac/">Preview a ZIP in Finder →</a><a href="../edit-zip-7z-mac/">Edit ZIP and 7z files →</a></div>
+      </div>
+    </article>
+  </main>
+  <footer>
+    <a href="../../#top">SnipZip</a>
+    <a href="../../formats.html">Formats</a>
+    <a href="../../guides/">Guides</a>
+    <a href="../../release-notes.html">Release notes</a>
+    <a href="../../faq.html">FAQ</a>
+    <a href="../../privacy.html">Privacy</a>
+    <a href="../../terms.html">Terms</a>
+    <a href="../../faq.html#support">Support</a>
+    <p class="publisher">© 2026 iRand OÜ <span aria-hidden="true">·</span> <a href="../../terms.html#trademarks">Apple trademark credits</a></p>
+  </footer>
+</body>
+</html>

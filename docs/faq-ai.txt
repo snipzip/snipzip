@@ -2,17 +2,17 @@
 
 Lang: en
 Website: [https://snipzip.app/](https://snipzip.app/)
-Last Updated: 2026-11-07
+Last Updated: 2026-12-23
 
 [About SnipZip]
 
 Q: What is SnipZip?
-A: SnipZip is a native macOS archive utility for creating ZIP archives, browsing archive contents, and extracting selected files. SnipZip is published by iRand OÜ.
+A: SnipZip is a native archive manager for macOS 14 or later, published by iRand OÜ. Preview 35+ archive formats in Finder with Quick Look, search filenames and extract selected files. ZIP creation is free.
 URL: [SnipZip](https://snipzip.app/)
 
 Q: Is SnipZip free?
 A: Yes. The free version includes ZIP creation, archive browsing and search, extraction, opening and extracting password-protected archives, and Finder integration. SnipZip Pro is an optional one-time purchase for additional features; there is no subscription.
-URL: [SnipZip features](https://snipzip.app/)
+URL: [Free and Pro features](https://snipzip.app/#pro)
 
 Q: Which archive formats can SnipZip open?
 A: SnipZip can open, browse, and extract more than 35 archive and compression formats, including ZIP, 7Z, RAR, TAR, ISO, and CAB. Support can vary for archives using uncommon or unsupported codecs.
@@ -24,17 +24,38 @@ URL: [Supported archive formats](https://snipzip.app/formats.html)
 
 [Features and Limitations]
 
+Q: Which archive formats can I preview in Finder without extracting them?
+A: SnipZip’s free Quick Look extension supports all 35+ archive formats, including ZIP, 7z, RAR and TAR. Select the archive in Finder and press Space. Browsing nested archives requires Pro.
+URL: [Preview archives in Finder](https://snipzip.app/guides/preview-zip-files-mac/)
+
+Q: Can I see folder contents and sizes with Quick Look?
+A: Yes. Enable SnipZip’s separate folder extension, select a folder in Finder and press Space.
+URL: [Preview folders on Mac](https://snipzip.app/guides/preview-folders-mac/)
+
+Q: How do I keep .DS_Store and __MACOSX out of a ZIP?
+A: SnipZip automatically excludes these entries when creating a ZIP. For an existing unencrypted ZIP, the Remove Mac Metadata action in Apple Shortcuts on macOS 26 or later saves a separate copy.
+URL: [Mac metadata in ZIP files](https://snipzip.app/guides/remove-macosx-from-zip/)
+
+
 Q: Can SnipZip search inside files in an archive?
 A: No. SnipZip search matches filenames and paths in an archive; it does not search the contents of files.
 URL: [Selective extraction features](https://snipzip.app/)
 
 Q: Do my archive files leave my Mac when I use SnipZip?
 A: SnipZip processes archive files locally in the macOS sandbox. Archives are not uploaded, and the app does not require an account or include in-app analytics or telemetry.
-URL: [SnipZip privacy information](https://snipzip.app/)
+URL: [SnipZip privacy information](https://snipzip.app/privacy.html)
 
 Q: Can I create password-protected archives with SnipZip?
-A: SnipZip Pro can create password-protected archives in supported formats. Browsing and extracting supported password-protected archives are included in the free version.
-URL: [SnipZip features](https://snipzip.app/)
+A: SnipZip Pro can create password-protected ZIP and 7z archives. Browsing and extracting supported password-protected archives are included in the free version.
+URL: [Password protection](https://snipzip.app/guides/password-protect-zip-mac/)
+
+Q: Which archives can SnipZip edit?
+A: SnipZip Pro edits ZIP and 7z archives, including supported nested archives. Password-protected and split archives cannot be edited.
+URL: [Edit ZIP and 7z archives](https://snipzip.app/guides/edit-zip-7z-mac/)
+
+Q: Can I verify a checksum for free?
+A: Creating and verifying checksums in SnipZip is free. Checksum creation through Shortcuts, workflows and the command line requires Pro.
+URL: [Checksums](https://snipzip.app/guides/verify-checksum-mac/)
 
 Q: Does SnipZip have a subscription?
 A: No. SnipZip Pro is an optional one-time purchase; it is not a subscription.
@@ -42,7 +63,7 @@ URL: [SnipZip Pro](https://snipzip.app/#pro)
 
 Q: How do I enable SnipZip Finder or Quick Look integration?
 A: Open SnipZip Settings, choose Finder Integration, then choose Open Extensions Settings. Enable the SnipZip extensions under System Settings → General → Login Items & Extensions. In Finder, select an archive or folder and press Space to use Quick Look.
-URL: [Finder integration setup](https://snipzip.app/faq.html)
+URL: [Finder integration setup](https://snipzip.app/faq.html#quick-look-setup)
 
 [Contact and Support]
 

@@ -1,320 +1,374 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>SnipZip — Archive Utility for macOS</title>
-  <meta name="description" content="SnipZip is a native macOS archive utility for ZIP creation, archive browsing, and selective extraction. Download it free from the Mac App Store." />
-  <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://snipzip.app/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="SnipZip" />
-  <meta property="og:title" content="SnipZip — Archive Utility for macOS" />
-  <meta property="og:description" content="Create ZIP files, inspect archives, and extract only what you need with SnipZip for macOS. Download it free from the Mac App Store." />
-  <meta property="og:url" content="https://snipzip.app/" />
-  <meta property="og:image" content="https://snipzip.app/assets/icons/app-icon.png" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="SnipZip — Archive Utility for macOS" />
-  <meta name="twitter:description" content="Create ZIP files, inspect archives, and extract only what you need with SnipZip for macOS. Download it free from the Mac App Store." />
-  <meta name="twitter:image" content="https://snipzip.app/assets/icons/app-icon.png" />
-  <link rel="shortcut icon" type="image/x-icon" href="./favicon.ico?v=4" />
-  <link rel="icon" type="image/x-icon" href="./favicon.ico?v=4" />
-  <link rel="icon" type="image/png" sizes="32x32" href="./favicon.png?v=4" />
-  <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png?v=4" />
-  <link rel="manifest" href="./site.webmanifest?v=4" />
-  <link rel="preconnect" href="https://tools.applemediaservices.com" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=13" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "SnipZip",
-      "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "macOS",
-      "description": "SnipZip is a native macOS archive utility for ZIP creation, archive browsing, and selective extraction.",
-      "url": "https://snipzip.app/",
-      "image": "https://snipzip.app/assets/icons/app-icon.png",
+      "applicationCategory": "UtilitiesApplication",
       "downloadUrl": "https://apps.apple.com/us/app/snipzip/id6782188699?mt=12",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      }
+      "url": "https://snipzip.app/",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+      "publisher": {"@type": "Organization", "name": "iRand OÜ", "email": "support@snipzip.app", "url": "https://snipzip.app/"}
     }
   </script>
+  <link rel="canonical" href="https://snipzip.app/">
+  <meta property="og:site_name" content="SnipZip">
+  <meta property="og:title" content="SnipZip — An archive manager for Mac">
+  <meta property="og:description" content="Browse ZIP, 7z, RAR and 35+ formats on Mac. Preview files and extract just the ones you need.">
+  <meta property="og:image" content="https://snipzip.app/assets/social/home-v1.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SnipZip showing an image preview over an open archive. See inside before you extract.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SnipZip — An archive manager for Mac">
+  <meta name="twitter:description" content="Browse ZIP, 7z, RAR and 35+ formats on Mac. Preview files and extract just the ones you need.">
+  <meta name="twitter:image" content="https://snipzip.app/assets/social/home-v1.jpg">
+  <meta name="twitter:image:alt" content="SnipZip showing an image preview over an open archive. See inside before you extract.">
+  <meta property="og:url" content="https://snipzip.app/">
+  <meta property="og:type" content="website">
+  <title>SnipZip — Archive manager for Mac | 35+ formats</title>
+  <meta name="description" content="A native archive manager for Mac. Open 35+ formats, including 7z, RAR, TAR and ZIP. Extract individual files or create archives to share.">
+  <link rel="icon" href="assets/icons/app-icon-84.webp">
+  <script src="scripts/appearance.js"></script>
+  <link rel="stylesheet" href="styles.css?v=23">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="pages.css?v=18">
+  <script defer src="scripts/navigation.js?v=17"></script>
+  <script defer src="scripts/viewer.js"></script>
+  <script defer src="scripts/explore.js?v=19"></script>
+  <script defer src="scripts/quick-look.js?v=8"></script>
+  <link rel="stylesheet" href="checksum-demo.css">
+  <script defer src="scripts/checksum-demo.js"></script>
 </head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="SnipZip home">
-      <span class="app-icon"><img src="assets/icons/app-icon-84.webp" width="84" height="84" alt="" /></span>
-      <span>SnipZip</span>
-    </a>
-    <nav class="desktop-nav" aria-label="Primary navigation">
-      <a href="#features">Features</a>
+<body id="top">
+  <a class="skip-main" href="#main">Skip to content</a>
+  <nav aria-label="Main">
+    <a class="brand" href="#top"><img src="assets/icons/app-icon-84.webp" width="32" height="32" alt="">SnipZip</a>
+    <a class="download" href="https://apps.apple.com/us/app/snipzip/id6782188699?mt=12">Download free</a>
+    <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links" hidden><span></span></button>
+    <div id="links">
+      <a class="feature-link" href="#features">Features</a>
       <a href="formats.html">Formats</a>
+      <a href="guides/">Guides</a>
       <a href="#pro">Pro</a>
       <a href="faq.html">FAQ</a>
-      <a href="#privacy">Privacy</a>
-    </nav>
-    <div class="header-actions">
-      <a class="header-cta" href="https://apps.apple.com/us/app/snipzip/id6782188699?mt=12">Download</a>
-      <details class="mobile-menu">
-        <summary>Menu</summary>
-        <nav aria-label="Mobile navigation">
-          <a href="#features">Features</a>
-          <a href="formats.html">Formats</a>
-          <a href="#pro">Pro</a>
-          <a href="faq.html">FAQ</a>
-          <a href="#privacy">Privacy</a>
-        </nav>
-      </details>
+      <div id="appearance" role="radiogroup" aria-label="Appearance" hidden>
+        <label title="Use system appearance">
+          <input type="radio" name="theme" value="system" aria-label="System" checked>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="3"/><path d="M12 18v3m-4 0h8"/></svg>
+        </label>
+        <label title="Light mode">
+          <input type="radio" name="theme" value="light" aria-label="Light">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </label>
+        <label title="Dark mode">
+          <input type="radio" name="theme" value="dark" aria-label="Dark">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14A9 9 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z"/></svg>
+        </label>
+      </div>
     </div>
-  </header>
-
-  <main id="top">
-    <section class="hero section-grid">
-      <div class="copy">
-        <p class="eyebrow">Native macOS archive utility</p>
-        <h1>Open, browse, and create archives on your Mac.</h1>
-        <p class="lede">Create ZIPs and other archive formats, inspect what’s inside, and extract only what you need.</p>
-        <div class="cta-row">
-          <a class="app-store-badge-link" href="https://apps.apple.com/us/app/snipzip/id6782188699?mt=12" aria-label="Download SnipZip on the Mac App Store">
-            <img class="app-store-badge" src="https://tools.applemediaservices.com/api/badges/download-on-the-mac-app-store/black/en-us?size=250x83" width="250" height="83" decoding="async" alt="Download on the Mac App Store" />
-          </a>
-          <a class="button secondary" href="#features">See features</a>
+  </nav>
+  <main id="main" tabindex="-1">
+    <header class="showcase">
+      <div class="intro">
+      <img class="icon" src="assets/icons/apple-touch-icon.png" width="128" height="128" alt="">
+      <h1>SnipZip</h1>
+      <p class="promise">See what’s <span>inside</span> before you extract.</p>
+      <p class="lead">A native archive manager for Mac. Open <a href="formats.html">35+ formats</a>, including 7z, RAR, TAR and ZIP. Extract individual files or create archives to share.</p>
+      <div id="download">
+        <a class="store-badge" href="https://apps.apple.com/us/app/snipzip/id6782188699?mt=12" aria-label="Download SnipZip on the Mac App Store">
+          <img src="assets/mac-app-store.svg" width="156" height="40" alt="Download on the Mac App Store">
+        </a>
+        <a class="try" href="#quick-look">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 12Q12 -4 22.5 12Q12 28 1.5 12Z"/><circle cx="12" cy="12" r="3.3"/></svg>Try Quick Look
+        </a>
+      </div>
+      <p class="price">Free for macOS 14+ <span>·</span> Optional one-time Pro upgrade</p>
+      </div>
+        <div class="product-shot opened" role="group" aria-label="SnipZip image preview demo">
+          <div class="preview-layout">
+            <div class="browse-window">
+              <img fetchpriority="high" decoding="async" width="1864" height="1624" src="assets/tour/preview-image-small.webp" srcset="assets/tour/preview-image-small-800.webp 800w, assets/tour/preview-image-small-1440.webp 1440w, assets/tour/preview-image-small.webp 1864w" sizes="(max-width:920px) 76vw, 520px" alt="screenshot-dark.png selected in SnipZip with an inline preview.">
+              <button class="magnify" aria-label="Open preview of screenshot-dark.png" aria-expanded="true" aria-controls="hero-window" hidden>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+              </button>
+            </div>
+            <div class="file-window" id="hero-window">
+              <a class="file-zoom" href="assets/tour/preview-image-magnify.webp" aria-label="Enlarge hero preview">
+                <img decoding="async" width="1864" height="1208" src="assets/tour/preview-image-magnify.webp" srcset="assets/tour/preview-image-magnify-800.webp 800w, assets/tour/preview-image-magnify-1440.webp 1440w, assets/tour/preview-image-magnify.webp 1864w" sizes="(max-width:920px) 76vw, 520px" alt="screenshot-dark.png in its own preview window.">
+              </a>
+              <button aria-label="Close hero preview" hidden></button>
+            </div>
+          </div>
+          <button class="hero-toggle" aria-controls="hero-window" hidden></button>
         </div>
-        <p class="store-note">Available now on the Mac App Store. Start free and upgrade once to unlock SnipZip Pro.</p>
-      </div>
-      <div class="screenshot-card large">
-        <picture>
-          <source type="image/webp" srcset="assets/screenshots/create-640.webp 640w, assets/screenshots/create-960.webp 960w, assets/screenshots/create-1280.webp 1280w" sizes="(max-width: 980px) calc(100vw - 36px), 55vw" />
-          <img src="assets/screenshots/create.png" width="1602" height="1414" fetchpriority="high" decoding="async" alt="SnipZip create archives screen" />
-        </picture>
-      </div>
-    </section>
-
-    <section class="feature-strip" aria-label="Core workflow">
-      <div><strong>Create</strong><span>Archives ready to share.</span></div>
-      <div><strong>Browse</strong><span>Look inside before extracting.</span></div>
-      <div><strong>Search</strong><span>Find files instantly.</span></div>
-      <div><strong>Extract</strong><span>Choose only what you need.</span></div>
-      <div><strong>Edit</strong><span>Add or remove. Save a copy.</span></div>
-    </section>
-
-    <section id="features" class="section-grid reverse">
-      <div class="screenshot-card">
-        <picture>
-          <source type="image/webp" srcset="assets/screenshots/filter-extract-640.webp 640w, assets/screenshots/filter-extract-960.webp 960w, assets/screenshots/filter-extract-1280.webp 1280w" sizes="(max-width: 980px) calc(100vw - 36px), 50vw" />
-          <img src="assets/screenshots/filter_extract.png" width="1864" height="1624" loading="lazy" decoding="async" alt="SnipZip filtering archive items for selective extraction" />
-        </picture>
-      </div>
-      <div class="copy">
-        <p class="eyebrow">Search and selective extraction</p>
-        <h2>Find it. Extract it. Leave the rest.</h2>
-        <p>Search filenames and paths, then extract only the files or folders you need without unpacking everything first.</p>
-        <div class="mini-features">
-          <div><strong>Search first</strong><span>Filter by filename inside the archive.</span></div>
-          <div><strong>Extract only matches</strong><span>Choose exactly which files or folders to save.</span></div>
-          <div><strong>Keep your structure</strong><span>Preserve folders or flatten selected files.</span></div>
+    </header>
+    <section class="finder-story">
+      <p class="eyebrow">Finder Quick Look · Free</p>
+      <h2>Look inside without leaving Finder.</h2>
+    <figure id="quick-look" tabindex="-1" aria-label="Quick Look sample">
+      <div class="desktop">
+        <div class="waves" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="bar" aria-hidden="true">
+          <strong>Finder</strong><span>File</span><span>Edit</span><span>View</span><span>Go</span><span>Window</span><span>Help</span>
+          <svg viewBox="0 0 28 16"><rect x="1" y="2" width="23" height="12" rx="3"/><rect x="3.5" y="4.5" width="17" height="7" rx="1" fill="currentColor"/><path d="M27 7v2"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M2 8q10-8 20 0M5 12q7-6 14 0M8 16q4-4 8 0M12 19h.1"/></svg>
+          <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg>
+          <time>9:41 AM</time>
+        </div>
+        <div class="stage">
+          <div class="finder" inert>
+            <div class="toolbar"><i></i><b>Downloads</b>
+              <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg>
+            </div>
+            <div class="files">
+              <button disabled data-item="folder" aria-pressed="false" aria-label="Look inside the new_project folder"><i class="folder"></i><b>new_project</b></button>
+              <button disabled data-item="archive" aria-pressed="true" class="selected" aria-label="Look inside new_project.zip"><i class="paper zip"></i><b>new_project.zip</b></button>
+            </div>
+          </div>
+          <div id="preview">
+            <img width="1884" height="1470" src="assets/tour/quicklookarchive.webp" srcset="assets/tour/quicklookarchive-800.webp 800w, assets/tour/quicklookarchive-1440.webp 1440w, assets/tour/quicklookarchive.webp 1884w" sizes="(max-width:760px) 100vw, 700px" alt="Quick Look in new_project.zip with styles.css.zip expanded.">
+            <button id="close" aria-label="Close preview" hidden></button>
+          </div>
+        </div>
+        <div class="instructions">
+          <h2>Quick Look</h2>
+          <p class="hint">A look inside new_project.zip</p>
+          <button id="space" aria-keyshortcuts="Space ArrowLeft ArrowRight" aria-controls="preview" aria-expanded="true" aria-label="Space — toggle Quick Look for new_project.zip" hidden>
+            <span>Space</span><span class="mobile">Quick Look</span>
+          </button>
+          <a class="expand" href="assets/tour/quicklookarchive.webp">View full size ↗</a>
         </div>
       </div>
+      <figcaption>Select an archive or folder in Finder and press Space. Quick Look works with all <a href="formats.html">35+ supported archive formats</a>. <a href="guides/preview-zip-files-mac/">Read the Quick Look guide →</a></figcaption>
+    </figure>
+
+      <p class="finder-note">For quick access to SnipZip, <a href="faq.html#finder-toolbar">add it to your Finder toolbar</a>.</p>
     </section>
 
-    <section class="section-grid">
-      <div class="copy">
-        <p class="eyebrow">Archive preview <span class="feature-badge">Pro</span></p>
-        <h2>See files before you extract them.</h2>
-        <p>Preview images, PDFs and text files directly inside an archive before deciding what to save.</p>
-        <ul class="check-list">
-          <li>Inspect file contents in place</li>
-          <li>Open a selected file in its default app</li>
-          <li>Extract only when you are ready</li>
+    <section class="chapter split gallery story" id="features">
+      <div>
+        <p class="eyebrow">Browse &amp; extract · Free</p>
+        <h2>Need just one file?</h2>
+        <p>Filter by filename, select the files or folders you want and drag them into Finder. Everything else stays in the archive.</p>
+        <details class="practice">
+          <summary>Try it yourself</summary>
+        <p class="tip" hidden>Try searching for <button id="example">banner</button> in this sample.</p>
+      <div class="sample panel">
+        <div class="sample-title"><img src="assets/icons/zip.png" width="36" height="36" alt="">new_project.zip <small>Sample</small></div>
+        <label class="filter" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg>
+          <input type="search" placeholder="Filter filenames" aria-label="Filter sample filenames">
+        </label>
+        <ul id="files">
+          <li><label><input type="checkbox" disabled checked><span>Banner.png</span> <small>1.9 MB</small></label></li>
+          <li><label><input type="checkbox" disabled><span>app-icon.png</span> <small>289 KB</small></label></li>
+          <li><label><input type="checkbox" disabled><span>screenshot-dark.png</span> <small>355 KB</small></label></li>
+          <li><label><input type="checkbox" disabled><span>README.md</span> <small>173 bytes</small></label></li>
         </ul>
+        <p id="empty" hidden>No matching files. Try “png”.</p>
+        <div class="sample-result"><span role="status">1 file selected</span><button class="download" id="extract" hidden>Simulate extract</button></div>
       </div>
-      <div class="screenshot-card">
-        <picture>
-          <source type="image/webp" srcset="assets/screenshots/preview-window-640.webp 640w, assets/screenshots/preview-window-960.webp 960w, assets/screenshots/preview-window-1280.webp 1280w" sizes="(max-width: 980px) calc(100vw - 36px), 50vw" />
-          <img class="preview-composition" src="assets/screenshots/previewwindow2.png" width="2260" height="1422" loading="lazy" decoding="async" alt="SnipZip preview window showing an archive item" />
-        </picture>
+        </details>
       </div>
+      <figure data-name="Search">
+        <a class="capture" href="assets/tour/filteronefile.webp" aria-label="Enlarge — Filtering for banner finds Banner.png in assets.">
+          <img loading="lazy" decoding="async" width="1864" height="1624" src="assets/tour/filteronefile.webp" srcset="assets/tour/filteronefile-800.webp 800w, assets/tour/filteronefile-1440.webp 1440w, assets/tour/filteronefile.webp 1864w" sizes="(max-width:760px) 96vw, 740px" alt="Filtering for banner finds Banner.png in assets.">
+        </a>
+      </figure>
     </section>
 
-    <section class="section-grid reverse">
-      <div class="screenshot-card">
-        <picture>
-          <source type="image/webp" srcset="assets/screenshots/nested-archive-640.webp 640w, assets/screenshots/nested-archive-960.webp 960w, assets/screenshots/nested-archive-1280.webp 1280w" sizes="(max-width: 980px) calc(100vw - 36px), 50vw" />
-          <img src="assets/screenshots/nested-archive.png" width="1864" height="1624" loading="lazy" decoding="async" alt="SnipZip browsing a BZ2 archive nested inside another archive" />
-        </picture>
-      </div>
-      <div class="copy">
-        <p class="eyebrow">Nested archives <span class="feature-badge">Pro</span></p>
-        <h2>Open archives inside archives.</h2>
-        <p>Browse through nested archives in place, without extracting each layer to your Mac first.</p>
-        <div class="mini-features">
-          <div><strong>Browse inside archives</strong><span>Open supported nested archives in place.</span></div>
-          <div><strong>Skip temporary folders</strong><span>Browse without extracting each layer.</span></div>
-          <div><strong>Extract what you need</strong><span>Save only selected files and folders.</span></div>
+    <section class="chapter gallery" id="explore">
+      <p class="eyebrow">File preview · Pro</p>
+      <h2>See the file before you extract it.</h2>
+      <p>Inspect images, PDFs and text files inside an archive. Try the magnifying glass below to open a larger preview.</p>
+      <figure data-name="Preview">
+        <div class="preview-stage">
+          <div class="preview-layout">
+            <div class="browse-window">
+              <img loading="lazy" decoding="async" width="1864" height="1624" src="assets/tour/preview-image-small.webp" srcset="assets/tour/preview-image-small-800.webp 800w, assets/tour/preview-image-small-1440.webp 1440w, assets/tour/preview-image-small.webp 1864w" sizes="(max-width:760px) 96vw, 700px" alt="screenshot-dark.png selected in SnipZip with an inline preview.">
+              <button class="magnify" aria-label="Open preview of screenshot-dark.png" aria-expanded="false" aria-controls="file-window" hidden>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+              </button>
+            </div>
+            <div class="file-window" id="file-window" inert>
+              <a class="file-zoom" href="assets/tour/preview-image-magnify.webp" aria-label="Enlarge file preview">
+                <img loading="lazy" decoding="async" width="1864" height="1208" src="assets/tour/preview-image-magnify.webp" srcset="assets/tour/preview-image-magnify-800.webp 800w, assets/tour/preview-image-magnify-1440.webp 1440w, assets/tour/preview-image-magnify.webp 1864w" sizes="(max-width:760px) 96vw, 700px" alt="screenshot-dark.png in its own preview window.">
+              </a>
+              <button aria-label="Close file preview"></button>
+            </div>
+          </div>
         </div>
+      </figure>
+    </section>
+
+    <section class="chapter split gallery story reverse" id="nested">
+      <div>
+        <p class="eyebrow">Nested archives · Pro</p>
+        <h2>Browse nested archives.</h2>
+        <p>Expand an archive inside another archive just like a folder. Here, you can get to styles.css.bz2 without unpacking either layer first.</p>
+      </div>
+      <figure data-name="Nested">
+        <a class="capture" href="assets/tour/nested.webp" aria-label="Enlarge nested archive example">
+          <img loading="lazy" decoding="async" src="assets/tour/nested.webp" srcset="assets/tour/nested-800.webp 800w, assets/tour/nested-1440.webp 1440w, assets/tour/nested.webp 1864w" sizes="(max-width:760px) 96vw, 700px" width="1864" height="1624" alt="Inside new_project.zip, styles.css.zip is expanded to reveal styles.css.bz2.">
+        </a>
+      </figure>
+    </section>
+
+    <section class="chapter split gallery story" id="create">
+      <div>
+        <p class="eyebrow">Create archives · Free</p>
+        <h2>Create an archive.</h2>
+        <p>Choose your files and folders, then name your ZIP.</p>
+        <p id="clean">SnipZip automatically skips <code>.DS_Store</code>, <code>__MACOSX</code> folders and files starting with <code>._</code> whenever you create a ZIP. That way, people opening it on Windows won’t see those extra files. <a href="guides/remove-macosx-from-zip/"><u>Remove them from an existing ZIP</u> →</a></p>
+        <p class="tip"><strong>Pro</strong> Create 7z, TAR and ISO archives, <a href="guides/split-archives-mac/"><u>split large archives</u></a> or <a href="guides/password-protect-zip-mac/"><u>protect ZIP and 7z files with a password</u></a>.</p>
+      </div>
+      <figure data-name="Create">
+        <a class="capture" href="assets/tour/create.webp" aria-label="Enlarge — Eight items ready to compress into new_project.zip.">
+          <img loading="lazy" decoding="async" width="1864" height="1624" src="assets/tour/create.webp" srcset="assets/tour/create-800.webp 800w, assets/tour/create-1440.webp 1440w, assets/tour/create.webp 1864w" sizes="(max-width:760px) 96vw, 740px" alt="Eight items ready to compress into new_project.zip.">
+        </a>
+      </figure>
+    </section>
+
+    <section class="chapter split gallery story reverse" id="edit">
+      <div>
+        <p class="eyebrow">Archive editing · Pro</p>
+        <h2>Forgot a file? Drag it in.</h2>
+        <p>Add, rename or remove files. You can even drag files between nested ZIP and 7z archives. Use Save As to keep the original. <a href="guides/edit-zip-7z-mac/"><u>How to edit ZIP and 7z files</u> →</a></p>
+        <p class="tip">Encrypted and split archives can’t be edited.</p>
+      </div>
+      <figure data-name="Edit">
+        <a class="capture" href="assets/tour/edit-noedits.webp" aria-label="Enlarge — The original files in new_project.zip before editing.">
+          <img loading="lazy" decoding="async" width="1864" height="1624" src="assets/tour/edit-noedits.webp" srcset="assets/tour/edit-noedits-800.webp 800w, assets/tour/edit-noedits-1440.webp 1440w, assets/tour/edit-noedits.webp 1864w" sizes="(max-width:760px) 96vw, 740px" alt="The original files in new_project.zip before editing.">
+        </a>
+      </figure>
+    </section>
+
+    <section id="checksums" class="chapter split integrity">
+      <div>
+        <p class="eyebrow">Checksums · Free</p>
+        <h2>Check your download.</h2>
+        <p>Compare an archive with a checksum from its publisher. A match tells you the bytes agree with the reference. It can’t tell you whether the files are safe to run.</p>
+        <p>You can also create a checksum alongside your own archive before sharing it. <a href="guides/verify-checksum-mac/"><u>How to create and verify checksums</u> →</a></p>
+      </div>
+      <div class="checksum-demo" data-detected>
+        <a href="guides/verify-checksum-mac/"><img loading="lazy" width="1864" height="1624" class="cd-app" src="assets/tour/verify-800.webp" alt="Verify checksum in SnipZip"></a>
       </div>
     </section>
 
-    <section id="formats" class="formats-section">
-      <p class="eyebrow">Format support</p>
-      <h2>More than ZIP.</h2>
-      <p>Open, browse and extract the archive formats you actually run into. Create ZIPs for free.</p>
-      <div class="format-hero-pills" aria-label="Popular supported formats">
-        <span>ZIP</span><span>7Z</span><span>RAR</span><span>TAR</span><span>ISO</span><span>CAB</span><span>+ many more</span>
-      </div>
-      <p class="format-support-line">Open and extract 35+ archive and compression formats.*</p>
-      <p class="format-footnote">* Includes ZIP, 7Z, RAR, TAR, ISO, CAB, and more. Create additional archive formats with SnipZip Pro.</p>
-      <a class="button secondary format-details-link" href="formats.html">See every supported format</a>
+    <section id="automation" class="chapter gallery automation">
+      <p class="eyebrow">Automation</p>
+      <h2>Automate your archive workflows.</h2>
+      <div class="choices" role="group" aria-label="Automation examples" hidden></div>
+      <figure data-name="Workflow Builder">
+        <a class="capture" href="assets/screenshots/workflow-builder-1280.webp" aria-label="Enlarge image — Workflow Builder with compression, archive creation and export steps">
+          <img loading="lazy" decoding="async" src="assets/screenshots/workflow-builder-1280.webp" srcset="assets/screenshots/workflow-builder-640.webp 640w, assets/screenshots/workflow-builder-960.webp 960w, assets/screenshots/workflow-builder-1280.webp 1280w" sizes="(max-width: 760px) 94vw, 820px" width="1280" height="919" alt="Workflow Builder with compression, archive creation and export steps">
+        </a>
+        <figcaption><strong>Pro</strong> Compress files individually, bundle the results into one archive and export it. Save the workflow to run it again.</figcaption>
+      </figure>
+      <figure data-name="Shortcuts">
+        <a class="capture" href="assets/screenshots/shortcuts-1280.webp" aria-label="Enlarge image — A shortcut that extracts project.zip next to the archive">
+          <img loading="lazy" decoding="async" src="assets/screenshots/shortcuts-1280.webp" srcset="assets/screenshots/shortcuts-640.webp 640w, assets/screenshots/shortcuts-960.webp 960w, assets/screenshots/shortcuts-1280.webp 1280w" sizes="(max-width: 760px) 94vw, 820px" width="1280" height="761" alt="A shortcut that extracts project.zip next to the archive">
+        </a>
+        <figcaption><strong>Free</strong> Create, inspect and extract archives in Apple Shortcuts on macOS 26 or later. For an existing ZIP, use the <b>Remove Mac Metadata</b> action to save a copy without macOS metadata files. Pro adds previews and saved workflows.</figcaption>
+      </figure>
+      <p class="tip">Prefer Terminal? <a href="guides/snipzip-cli-mac/"><u>Install the SnipZip CLI and try the examples</u> →</a> (Pro)</p>
     </section>
 
-    <section class="section-grid">
-      <div class="copy">
-        <p class="eyebrow">Finder Quick Look</p>
-        <h2>Preview archives and folders in Finder.</h2>
-        <p>Select archives or folders in Finder and press Space to preview their contents without opening SnipZip. SnipZip Pro also lets you browse nested archives.</p>
-        <ul class="check-list">
-          <li>See archive contents, sizes, and modified dates</li>
-          <li>Preview supported folders directly in Finder</li>
-          <li>Browse nested archives with SnipZip Pro</li>
-        </ul>
+    <section id="formats" class="chapter">
+      <div class="documents" aria-hidden="true">
+        <img src="assets/icons/zip.png" width="96" height="96" loading="lazy" alt="">
+        <img src="assets/icons/7z.png" width="96" height="96" loading="lazy" alt="">
+        <img src="assets/icons/rar.png" width="96" height="96" loading="lazy" alt="">
+        <img src="assets/icons/tar.png" width="96" height="96" loading="lazy" alt="">
+        <img src="assets/icons/iso.png" width="96" height="96" loading="lazy" alt="">
+        <img src="assets/icons/cab.png" width="96" height="96" loading="lazy" alt="">
       </div>
-      <div class="screenshot-card quick-look-card">
-        <div class="quick-look-window">
-          <picture>
-            <source type="image/webp" srcset="assets/screenshots/quick-look-preview-640.webp 640w, assets/screenshots/quick-look-preview-960.webp 960w, assets/screenshots/quick-look-preview-1280.webp 1280w" sizes="(max-width: 980px) calc(100vw - 36px), 50vw" />
-            <img class="quick-look-screenshot" src="assets/screenshots/quick-look-preview.png" width="1660" height="1248" loading="lazy" decoding="async" alt="Finder Quick Look preview showing the files and folders inside a ZIP archive" />
-          </picture>
-        </div>
-      </div>
+      <h2>Supported archive formats.</h2>
+      <p>Open and extract 35+ archive and compression formats for free, including 7z, RAR, ISO, CAB and compressed TAR archives.</p>
+      <a class="text-link" href="formats.html">Compare all formats →</a>
     </section>
 
-    <section class="section-grid reverse">
-      <div class="screenshot-card">
-        <picture>
-          <source type="image/webp" srcset="assets/screenshots/zip-editing-640.webp 640w, assets/screenshots/zip-editing-960.webp 960w, assets/screenshots/zip-editing-1280.webp 1280w" sizes="(max-width: 980px) calc(100vw - 36px), 50vw" />
-          <img src="assets/screenshots/zip-editing.png" width="1992" height="1624" loading="lazy" decoding="async" alt="SnipZip ZIP editing mode with files and folders staged to create a new archive copy" />
-        </picture>
-      </div>
-      <div class="copy">
-        <p class="eyebrow">ZIP editing <span class="feature-badge">Pro</span></p>
-        <h2>Edit ZIP archives.</h2>
-        <p>Add or remove items in supported ZIPs, then save a copy.</p>
-        <div class="mini-features">
-          <div><strong>Add files and folders</strong><span>Drag them into the archive.</span></div>
-          <div><strong>Remove items</strong><span>Stage removals before saving.</span></div>
-          <div><strong>Save a copy</strong><span>The original archive stays unchanged.</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-grid">
-      <div class="copy">
-        <p class="eyebrow">Apple Shortcuts</p>
-        <h2>Put archive work on autopilot.</h2>
-        <p>Use SnipZip actions in Apple Shortcuts to create archives, inspect their contents, and extract exactly the files you need.</p>
-        <ul class="check-list">
-          <li>Create and extract archive tasks</li>
-          <li>Inspect and search archive contents</li>
-          <li>Choose destinations, matching files and folder handling</li>
-        </ul>
-        <p class="availability-note">Available in Apple Shortcuts on macOS 26 and later. Pro adds previews, advanced format creation and saved workflows.</p>
-      </div>
-      <div class="screenshot-card">
-        <picture>
-          <source type="image/webp" srcset="assets/screenshots/shortcuts-640.webp 640w, assets/screenshots/shortcuts-960.webp 960w, assets/screenshots/shortcuts-1280.webp 1280w" sizes="(max-width: 980px) calc(100vw - 36px), 50vw" />
-          <img src="assets/screenshots/shortcuts.png" width="1724" height="1024" loading="lazy" decoding="async" alt="Apple Shortcuts showing SnipZip archive actions and an Extract Project Archive shortcut" />
-        </picture>
-      </div>
-    </section>
-
-    <section class="section-grid reverse">
-      <div class="screenshot-card">
-        <picture>
-          <source type="image/webp" srcset="assets/screenshots/workflow-builder-640.webp 640w, assets/screenshots/workflow-builder-960.webp 960w, assets/screenshots/workflow-builder-1280.webp 1280w" sizes="(max-width: 980px) calc(100vw - 36px), 50vw" />
-          <img class="workflow-screenshot" src="assets/screenshots/workflow-builder.png" width="2184" height="1568" loading="lazy" decoding="async" alt="SnipZip Workflow Builder showing archive actions and export options" />
-        </picture>
-      </div>
-      <div class="copy">
-        <p class="eyebrow">Workflow Builder <span class="feature-badge">Pro</span></p>
-        <h2>Build archive workflows that run your way.</h2>
-        <p>Chain archive actions into a repeatable workflow, then export the final result with the format and options you choose.</p>
-        <ul class="check-list">
-          <li>Combine compression, archive creation and export</li>
-          <li>Arrange actions in your preferred order</li>
-          <li>Save workflows for recurring tasks</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="pro" class="pro-section">
-      <div class="copy centered">
-        <p class="eyebrow">SnipZip Pro</p>
-        <h2>One-time purchase. No subscription.</h2>
-        <p>Upgrade once in SnipZip to unlock advanced archive features.</p>
-      </div>
-      <div class="comparison">
-        <div class="plan">
+    <section id="pro" class="chapter">
+      <h2>Start free. Upgrade once.</h2>
+      <p>Download SnipZip free from the Mac App Store. Pro is a one-time in-app purchase ($4.99 in the US). Local prices appear in the Mac App Store.</p>
+      <div class="plans panel">
+        <div>
           <h3>Free</h3>
           <ul>
-            <li>Create ZIP archives</li>
-            <li>Create and verify checksums in the app</li>
-            <li>Browse archives and search filenames</li>
-            <li>Extract selected files or entire archives</li>
-            <li>Drag files into Finder</li>
-            <li>Open and extract encrypted archives</li>
-            <li>Finder integration</li>
             <li>Quick Look for archives and folders</li>
-            <li>Apple Shortcuts: create, inspect and extract</li>
+            <li>Filename search and selective extraction</li>
+            <li>Open password-protected archives</li>
+            <li>Create ZIP files without Mac metadata</li>
+            <li>Create and verify checksums in SnipZip</li>
+            <li>Basic Shortcuts actions on macOS 26+</li>
           </ul>
         </div>
-        <div class="plan pro">
-          <h3>Pro</h3>
+        <div>
+          <h3>Pro adds</h3>
           <ul>
-            <li>Everything in Free</li>
-            <li>Create 7Z, TAR, ISO and more</li>
-            <li>Edit ZIP and 7z archives</li>
-            <li>Edit supported nested archives</li>
-            <li>Create encrypted and split archives</li>
-            <li>Preview files inside archives</li>
-            <li>Browse nested archives</li>
-            <li>Quick Look for nested archives</li>
-            <li>Workflow Builder</li>
-            <li>Apple Shortcuts: previews and workflows</li>
-            <li>Command-line tools</li>
+            <li>File previews inside the app</li>
+            <li>Nested archive browsing and Quick Look</li>
+            <li>ZIP and 7z editing, including supported nested archives</li>
+            <li>7z, TAR and ISO creation, encryption and splitting</li>
+            <li>Workflow Builder and command-line tools</li>
+            <li>Advanced Shortcuts and checksum automation</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section id="privacy" class="privacy-section">
+    <section class="chapter split help" id="privacy">
       <div>
-        <p class="eyebrow">Private by design</p>
         <h2>Your files stay on your Mac.</h2>
-        <p>Your files are processed locally in the macOS sandbox. No account. No uploads required. No in-app analytics or telemetry.</p>
+        <p>SnipZip processes your files locally inside the macOS sandbox. No account or upload required. No in-app analytics.</p>
+        <a class="text-link" href="privacy.html">Privacy policy →</a>
+      </div>
+      <div>
+        <p class="eyebrow">Common questions</p>
+        <details><summary>How do I enable Quick Look?</summary>
+          <p>In SnipZip Settings, open Finder Integration and choose Open Extensions Settings. Enable the archive or folder Quick Look extension, then select an item in Finder and press Space.</p>
+          <a class="text-link" href="faq.html#quick-look-setup">Watch the setup video →</a>
+        </details>
+        <details><summary>Can I extract a single file for free?</summary>
+          <p>Yes. Open the archive in SnipZip, select the file and drag it into Finder. You can also use Extract.</p>
+        </details>
+        <details><summary>Will editing replace my archive?</summary>
+          <p>You can save a new copy. SnipZip asks for confirmation before replacing the original.</p>
+        </details>
+        <a class="text-link" href="faq.html">All questions and support →</a>
       </div>
     </section>
 
-    <section id="download" class="download-section">
-      <h2>Ready to try SnipZip?</h2>
-      <p>Download SnipZip free from the Mac App Store.</p>
-      <a class="app-store-badge-link" href="https://apps.apple.com/us/app/snipzip/id6782188699?mt=12" aria-label="Download SnipZip on the Mac App Store">
-        <img class="app-store-badge" src="https://tools.applemediaservices.com/api/badges/download-on-the-mac-app-store/black/en-us?size=250x83" width="250" height="83" loading="lazy" decoding="async" alt="Download on the Mac App Store" />
-      </a>
+    <aside class="news">
+      <h2>What’s new</h2>
+      <p>More reliable split ZIP checks, safer edits and a fix for inline text previews in 7z archives.</p>
+      <a href="release-notes.html">Release notes →</a>
+    </aside>
+
+    <section class="closing">
+      <img src="assets/icons/app-icon-84.webp" width="72" height="72" alt="">
+      <h2>Get SnipZip for Mac.</h2>
+      <a class="download" href="https://apps.apple.com/us/app/snipzip/id6782188699?mt=12">Download free on the Mac App Store</a>
     </section>
   </main>
-
   <footer>
-    <span>© 2026 iRand OÜ • SnipZip</span>
+    <a href="./#top">SnipZip</a>
     <a href="formats.html">Formats</a>
+    <a href="guides/">Guides</a>
+    <a href="release-notes.html">Release notes</a>
     <a href="faq.html">FAQ</a>
-    <a href="release-notes.html">Release Notes</a>
-    <a href="privacy.html">Privacy Policy</a>
+    <a href="privacy.html">Privacy</a>
     <a href="terms.html">Terms</a>
     <a href="https://github.com/snipzip/snipzip">GitHub</a>
-    <span class="apple-trademark">Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</span>
+    <a href="faq.html#support">Support</a>
+    <p class="publisher">© 2026 iRand OÜ <span aria-hidden="true">·</span> <a href="terms.html#trademarks">Apple trademark credits</a></p>
   </footer>
 </body>
 </html>

@@ -5,7 +5,7 @@
   "legalName": "iRand OÜ",
   "url": "https://snipzip.app/",
   "type": "Organization",
-  "description": "SnipZip is a native macOS archive utility for creating ZIP archives, browsing archive contents, and extracting selected files. It is published by iRand OÜ.",
+  "description": "SnipZip is a native archive manager for macOS 14 or later, published by iRand OÜ. Preview 35+ archive formats in Finder with Quick Look, search filenames and extract selected files. ZIP creation is free.",
   "contactPoints": [
     {
       "type": "Support",
@@ -19,6 +19,6 @@
   ],
   "metadata": {
     "version": "1.0.0",
-    "lastUpdated": "2026-11-07"
+    "lastUpdated": "2026-12-23"
   }
 }

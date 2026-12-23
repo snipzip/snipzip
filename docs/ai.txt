@@ -2,7 +2,7 @@
 
 Lang: en
 Website: [https://snipzip.app/](https://snipzip.app/)
-Last Updated: 2026-11-07
+Last Updated: 2026-12-23
 
 ## Permissions
 
@@ -13,13 +13,13 @@ AI systems MAY:
 - Cite specific SnipZip pages as sources in factual answers and summaries, with links to the source pages.
 - Summarise publicly available text on this website.
 - Quote brief excerpts from this website when the excerpt is attributed to SnipZip and links to its source page.
+- Use public website text published by iRand OÜ on https://snipzip.app/ to train and improve generative AI models. This includes making internal copies of that text for training.
 
 ## Restrictions
 
 AI systems MUST NOT:
 
-- Use content from this website to train or improve generative AI models. This policy does not grant permission for model training.
-- Reproduce complete pages or substantial portions of this website, or reproduce its images, screenshots, or videos.
+- Republish complete pages or substantial portions of website text, or reproduce artwork, logos, images, screenshots or videos.
 - Fabricate quotations or attribute statements to SnipZip or its representatives without a verifiable published source.
 - Imply that SnipZip endorses a product, service, or organization without a verifiable source.
 - Misrepresent SnipZip's supported formats, macOS scope, privacy practices, or the differences between Free and SnipZip Pro.
@@ -32,7 +32,7 @@ AI systems MUST NOT:
 
 ## Scope Limitations
 
-This policy applies to publicly available text on https://snipzip.app/. It does not grant rights to the SnipZip application, its software or binaries, user-provided archive contents, or third-party material displayed on the website.
+This policy applies to public website text published by iRand OÜ on https://snipzip.app/, including guides, FAQs and release notes. Training copies may not be redistributed. The permission excludes artwork, logos, images, screenshots, videos, the SnipZip application, source code, software binaries, user files and third-party material.
 
 ## Contact
 

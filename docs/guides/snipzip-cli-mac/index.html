@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://snipzip.app/guides/snipzip-cli-mac/">
+  <meta property="og:url" content="https://snipzip.app/guides/snipzip-cli-mac/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to use the SnipZip CLI in Terminal on Mac — SnipZip">
+  <meta property="og:description" content="Install the SnipZip command-line tool on Mac. Copy Terminal commands to list files, extract one entry, test an archive, verify SHA-256 checksums and create ZIP or 7z files.">
+  <meta property="og:image" content="https://snipzip.app/assets/tour/quicklookarchive-1440.webp">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to use the SnipZip CLI in Terminal on Mac", "description": "Install the SnipZip command-line tool on Mac. Copy Terminal commands to list files, extract one entry, test an archive, verify SHA-256 checksums and create ZIP or 7z files.", "mainEntityOfPage": "https://snipzip.app/guides/snipzip-cli-mac/", "publisher": {"@type": "Organization", "name": "iRand OÜ", "url": "https://snipzip.app/"}}</script>
+  <title>How to use the SnipZip CLI in Terminal on Mac — SnipZip</title>
+  <meta name="description" content="Install the SnipZip command-line tool on Mac. Copy Terminal commands to list files, extract one entry, test an archive, verify SHA-256 checksums and create ZIP or 7z files.">
+  <link rel="icon" href="../../assets/icons/app-icon-84.webp">
+  <script src="../../scripts/appearance.js"></script>
+  <link rel="stylesheet" href="../../styles.css?v=23">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../../pages.css?v=18">
+  <script defer src="../../scripts/navigation.js?v=17"></script>
+  <link rel="stylesheet" href="../../guides/guide.css?v=3">
+  <script defer src="../../scripts/cli-guide.js"></script>
+  <script defer src="../../scripts/viewer.js"></script>
+</head>
+<body id="top">
+  <a class="skip-main" href="#main">Skip to content</a>
+  <nav aria-label="Main">
+    <a class="brand" href="../../#top"><img src="../../assets/icons/app-icon-84.webp" width="32" height="32" alt="">SnipZip</a>
+    <a class="download" href="https://apps.apple.com/us/app/snipzip/id6782188699?mt=12">Download free</a>
+    <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links" hidden><span></span></button>
+    <div id="links">
+      <a class="feature-link" href="../../#features">Features</a>
+      <a href="../../formats.html">Formats</a>
+      <a aria-current="page" href="../../guides/">Guides</a>
+      <a href="../../#pro">Pro</a>
+      <a href="../../faq.html">FAQ</a>
+      <div id="appearance" role="radiogroup" aria-label="Appearance" hidden>
+        <label title="Use system appearance">
+          <input type="radio" name="theme" value="system" aria-label="System" checked>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="3"/><path d="M12 18v3m-4 0h8"/></svg>
+        </label>
+        <label title="Light mode">
+          <input type="radio" name="theme" value="light" aria-label="Light">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </label>
+        <label title="Dark mode">
+          <input type="radio" name="theme" value="dark" aria-label="Dark">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14A9 9 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z"/></svg>
+        </label>
+      </div>
+    </div>
+  </nav>
+  <main id="main" tabindex="-1">
+    <article>
+      <header class="intro">
+        <a href="../../guides/">Guides</a> / Terminal
+        <h1>How to use the SnipZip CLI on Mac</h1>
+        <p>Need one file from a ZIP? Use <code>snipzip list</code> to find its name, then <code>snipzip extract</code> to get just that file. Try both commands in Terminal with a small sample archive.</p>
+        <small>By iRand OÜ · 4 min read · <a href="../../#pro">SnipZip Pro</a></small>
+      </header>
+      <div class="reading cli-guide">
+        <p><a href="#install">Install</a> · <a href="#example">Try the example</a> · <a href="#create">Create archives</a> · <a href="#more">More commands</a> · <a href="#help">Troubleshooting</a></p>
+        <h2 id="install">Install the command-line tool</h2>
+        <ol>
+          <li>In SnipZip, open <b>Settings → Command Line</b>.</li>
+          <li>Click <b>Install</b>. If you see <b>Grant Access &amp; Install</b>, follow the folder access prompt. If the button says <b>Configure Terminal</b>, click it to finish setup.</li>
+          <li>When the status reads <b>Ready</b>, open a new Terminal window.</li>
+        </ol>
+        <div class="cli-setup" role="group" aria-label="Installation screenshots">
+          <input type="radio" name="setup" id="cli-install" checked><label for="cli-install">1. Install</label>
+          <input type="radio" name="setup" id="cli-ready"><label for="cli-ready">2. Ready</label>
+          <a class="zip-shot install-shot" href="../../assets/tour/cli-install.webp"><img width="1744" height="1278" src="../../assets/tour/cli-install.webp" alt="Command Line settings showing Not Installed and the blue Install button"></a>
+          <a class="zip-shot ready-shot" href="../../assets/tour/cli-ready.webp"><img width="1744" height="1278" src="../../assets/tour/cli-ready.webp" alt="The green Ready status and Refresh CLI Pro Access button"></a>
+        </div>
+        <p>Copy this command into Terminal and press Return. You should see the installed version of <code>snipzip</code>.</p>
+        <div class="terminal-example"><div><span>Check installation</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>snipzip --version</code></pre></div>
+        <details><summary>Prefer to install from Terminal?</summary>
+          <p>Expand <b>Details</b> in Command Line settings. Click <b>Copy</b> beside <b>Manual install</b>, then run that command in Terminal. Copying it from your app gives you the correct path for your installation.</p>
+          <a class="zip-shot" href="../../assets/tour/cli-manual.webp"><img loading="lazy" src="../../assets/tour/cli-manual.webp" width="972" height="162" alt="Manual install command and Copy button under Details"></a>
+        </details>
+        <h2 id="example">Extract one file from a ZIP</h2>
+        <p>Run the blocks in order in the same Terminal window. This first one uses built-in macOS tools to create a new <b>SnipZip-Demo</b> folder with a unique suffix in your home folder, two text files, a ZIP and a checksum. Keep the printed folder path handy.</p>
+        <div class="terminal-example"><div><span>Set up the sample</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>demo=$(mktemp -d "$HOME/SnipZip-Demo.XXXXXX") &amp;&amp;
+cd "$demo" &amp;&amp;
+mkdir Restored &amp;&amp;
+printf 'Release notes\n' &gt; "Release Notes.txt" &amp;&amp;
+printf 'Draft\n' &gt; draft.txt &amp;&amp;
+/usr/bin/zip -q Sample.zip "Release Notes.txt" draft.txt &amp;&amp;
+shasum -a 256 Sample.zip &gt; Sample.zip.sha256 &amp;&amp;
+pwd</code></pre></div>
+        <p><b>Folder permissions.</b> The SnipZip app and its command-line tool keep separate folder permissions. If you already granted the CLI access to a folder, that includes its subfolders. For example, a CLI grant for your home folder covers this demo.</p>
+        <p><b>List the files.</b> You should see <code>Release Notes.txt</code> and <code>draft.txt</code>.</p>
+        <div class="terminal-example"><div><span>List archive contents</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>snipzip list Sample.zip</code></pre></div>
+        <details id="access">
+          <summary>Did SnipZip report that it can’t access the sample?</summary>
+          <p>If the files appeared, skip this step. Otherwise, grant the CLI access to just the demo folder.</p>
+        <div class="terminal-example"><div><span>Open the folder picker</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>snipzip grant</code></pre></div>
+        <p>In the folder picker, press <kbd>⌘⇧G</kbd>, paste the full path printed by the setup block and press Return. With the demo folder open, click <b>Grant Access</b>. Wait for <code>Granted SnipZip CLI access to</code> followed by the folder path and run <code>snipzip list Sample.zip</code> again.</p>
+        </details>
+        <p><b>Extract the release notes.</b> Quote the name because it contains a space. For files inside folders, use the complete path shown by <code>list</code>.</p>
+        <div class="terminal-example"><div><span>Extract one entry</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>snipzip extract Sample.zip "Release Notes.txt" --to Restored</code></pre></div>
+        <p>Open the destination in Finder. Only <b>Release Notes.txt</b> should be there. Omit the entry name from the extraction command when you want everything.</p>
+        <div class="terminal-example"><div><span>Inspect the result</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>open Restored</code></pre></div>
+        <h2>Test the archive and check its checksum</h2>
+        <p><code>test</code> checks whether SnipZip can read the archive. For the sample, expect <code>OK</code>.</p>
+        <div class="terminal-example"><div><span>Test the ZIP</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>snipzip test Sample.zip</code></pre></div>
+        <p><code>verify-checksum</code> compares the file with a reference. SnipZip finds <code>Sample.zip.sha256</code> beside the archive and reports whether the values match.</p>
+        <div class="terminal-example"><div><span>Verify SHA-256</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>snipzip verify-checksum Sample.zip</code></pre></div>
+        <p>Here you created the reference yourself to practise the command. For a real download, use a <a href="../verify-checksum-mac/">checksum from the publisher</a>.</p>
+        <h2 id="create">Create a ZIP or 7z archive</h2>
+        <p>Put the output filename first, followed by the files or folders to include. These examples use the <code>Restored</code> folder from above. Pick a fresh output name each time.</p>
+        <div class="terminal-example"><div><span>Create a ZIP and a SHA-256 file</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>snipzip create Release.zip Restored --contents-only --sha256</code></pre></div>
+        <p><code>--contents-only</code> puts the release notes at the top level of the ZIP. Leave it out to keep the enclosing folder, as in this 7z example.</p>
+        <div class="terminal-example"><div><span>Create a 7z archive</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>snipzip create Release.7z Restored --format 7z --compression best</code></pre></div>
+        <h2 id="more">More commands for scripts</h2>
+        <p>Get a structured list of entries, including paths and sizes. Drop <code>--pretty</code> for compact JSON.</p>
+        <div class="terminal-example"><div><span>List as JSON</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>snipzip list Sample.zip --json --pretty</code></pre></div>
+        <p>Check which formats are available, or look up a specific format’s capabilities.</p>
+        <div class="terminal-example"><div><span>Inspect 7z support</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>snipzip formats 7z</code></pre></div>
+        <p>To reuse a workflow from SnipZip, first find its saved name or ID.</p>
+        <div class="terminal-example"><div><span>List saved workflows</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>snipzip workflows list</code></pre></div>
+        <p>For example, if you have a ZIP workflow named <b>CSV Upload</b>, you can run it on a folder called <b>Reports</b>. Substitute your own workflow, source and output names. The workflow supplies the format and compression settings.</p>
+        <div class="terminal-example"><div><span>Run a saved workflow</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>snipzip create Upload.zip Reports --workflow "CSV Upload"</code></pre></div>
+        <h2 id="help">Troubleshooting</h2>
+        <details id="cli-status"><summary>Which folders can the CLI access?</summary>
+          <p>Run this from the folder you want to check. It won’t change your permissions.</p>
+          <div class="terminal-example"><div><span>Check CLI status</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>snipzip self-status</code></pre></div>
+          <p><b>Granted folders</b> counts the CLI’s saved grants. It can differ from the number in SnipZip Settings. Look for <b>Current directory access</b> to see whether the CLI has access where you’re working.</p>
+          <p>To check a specific path, replace the example below with your folder. If <b>Checked path access</b> is <code>false</code>, use <code>snipzip grant</code> and choose that folder.</p>
+          <div class="terminal-example"><div><span>Check a specific folder</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>snipzip self-status --check-access "$HOME/Downloads"</code></pre></div>
+        </details>
+        <details><summary>Terminal says “command not found”</summary>
+          <p>Check for <b>Ready</b> in SnipZip’s Command Line settings. Open a new Terminal window or add the installation directory to your current session.</p>
+        <div class="terminal-example"><div><span>Update the current session</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>export PATH="$HOME/.local/bin:$PATH"</code></pre></div>
+        </details>
+        <details><summary>SnipZip can’t access a folder</summary>
+          <p>If Terminal prints <code>No folder access granted.</code>, the picker returned without a folder selection. Run <code>pwd</code> to see your current folder. Run the command below and press <kbd>⌘⇧G</kbd> in the picker. Paste the path, press Return and click <b>Grant Access</b>. Choose only the folder you need.</p>
+        <div class="terminal-example"><div><span>Choose a folder</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>snipzip grant</code></pre></div>
+        </details>
+        <details><summary>The CLI doesn’t recognise my Pro purchase</summary><p>Open <b>Settings → Command Line</b> in SnipZip and click <b>Refresh CLI Pro Access</b>. Then retry your command.</p></details>
+        <details><summary>Where can I see every option?</summary><p>Run <code>snipzip --help</code> for the overview or ask for help with a specific command.</p>
+        <div class="terminal-example"><div><span>Show extraction options</span><button hidden type="button" aria-live="polite">Copy</button></div><pre><code>snipzip help extract</code></pre></div>
+        </details>
+        <div class="related"><a href="../../formats.html">Supported formats →</a><a href="../verify-checksum-mac/">Verify checksums in SnipZip →</a></div>
+      </div>
+    </article>
+  </main>
+  <footer>
+    <a href="../../#top">SnipZip</a>
+    <a href="../../formats.html">Formats</a>
+    <a href="../../guides/">Guides</a>
+    <a href="../../release-notes.html">Release notes</a>
+    <a href="../../faq.html">FAQ</a>
+    <a href="../../privacy.html">Privacy</a>
+    <a href="../../terms.html">Terms</a>
+    <a href="../../faq.html#support">Support</a>
+    <p class="publisher">© 2026 iRand OÜ <span aria-hidden="true">·</span> <a href="../../terms.html#trademarks">Apple trademark credits</a></p>
+  </footer>
+</body>
+</html>

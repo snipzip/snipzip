@@ -2,38 +2,41 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://snipzip.app/</loc>
-    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://snipzip.app/formats.html</loc>
-    <lastmod>2026-08-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://snipzip.app/faq.html</loc>
-    <lastmod>2026-08-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://snipzip.app/release-notes.html</loc>
-    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://snipzip.app/privacy.html</loc>
-    <lastmod>2026-08-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://snipzip.app/terms.html</loc>
-    <lastmod>2026-08-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
+  <url><loc>https://snipzip.app/guides/</loc></url>
+  <url><loc>https://snipzip.app/guides/preview-zip-files-mac/</loc></url>
+  <url><loc>https://snipzip.app/guides/preview-folders-mac/</loc></url>
+  <url><loc>https://snipzip.app/guides/remove-macosx-from-zip/</loc></url>
+  <url><loc>https://snipzip.app/guides/verify-checksum-mac/</loc></url>
+  <url><loc>https://snipzip.app/guides/edit-zip-7z-mac/</loc></url>
+  <url><loc>https://snipzip.app/guides/snipzip-cli-mac/</loc></url>
+  <url><loc>https://snipzip.app/guides/password-protect-zip-mac/</loc></url>
+  <url><loc>https://snipzip.app/guides/split-archives-mac/</loc></url>
 </urlset>
